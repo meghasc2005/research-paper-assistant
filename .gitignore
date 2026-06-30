@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual Environments
+venv/
+.venv/
+
+# Environment Variables
+.env
+
+# macOS
+.DS_Store
+
+# VS Code
+.vscode/
+
+# PyTest
+.pytest_cache/
+
+# MyPy
+.mypy_cache/
+
+# Logs
+*.log
+
+# Chroma Database
+chroma/
+chromadb/
+chroma_db/
+*.sqlite3
+*.db
+
+# Streamlit
+.streamlit/
+
+# Build
+build/
+dist/
+*.egg-info/
+# Local vector database
+data/chroma_db/
+
+# Uploaded PDFs used for local testing
+data/uploads/
